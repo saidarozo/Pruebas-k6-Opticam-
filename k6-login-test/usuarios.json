@@ -1,0 +1,11 @@
+[
+  { "email": "maria@email.com", "contrasena": "Maria123*" },
+  { "email": "carlos@email.com", "contrasena": "Carlos456*" },
+  { "email": "laura@email.com", "contrasena": "Laura202*" },
+  { "email": "juan@email.com", "contrasena": "Juan303*" },
+  { "email": "patricia@email.com", "contrasena": "Patricia404*" },
+  { "email": "carmen@email.com", "contrasena": "Carmen606*" },
+  { "email": "ana@email.com", "contrasena": "Ana789*" },
+  { "email": "luis@email.com", "contrasena": "Luis101*" },
+  { "email": "admin@opticam.com", "contrasena": "Admin123!" }
+]
