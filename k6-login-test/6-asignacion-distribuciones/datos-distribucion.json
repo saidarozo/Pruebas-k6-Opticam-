@@ -1,0 +1,10 @@
+{
+  "credenciales_admin": {
+    "email": "admin@opticam.com",
+    "contrasena": "Admin123!"
+  },
+  "repartidor": {
+    "id_usuario": 8,
+    "nombre_esperado": "Ana Martínez"
+  }
+}

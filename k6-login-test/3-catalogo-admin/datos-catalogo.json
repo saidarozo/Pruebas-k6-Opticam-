@@ -1,0 +1,17 @@
+{
+  "credenciales_admin": {
+    "email": "admin@opticam.com",
+    "contrasena": "Admin123!"
+  },
+  "productos": {
+    "ids": [1, 2, 3, 4, 5, 11, 12, 13, 14, 15, 21, 22, 23, 24, 25, 30],
+    "busqueda_nombre": "Montura",
+    "busqueda_vacia": "",
+    "filtro_precio": {
+      "min": 100000,
+      "max": 300000
+    }
+  },
+  "categorias": ["MONTURAS", "ACCESORIOS", "GAFAS DE SOL"],
+  "marcas": ["Rayban", "Oakley", "Nike", "Generic"]
+}

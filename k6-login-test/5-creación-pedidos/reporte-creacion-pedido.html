@@ -1,0 +1,100 @@
+
+    <!DOCTYPE html>
+    <html lang="es">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Reporte Flujo 6 - Creación de Pedido</title>
+      <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 40px; background: #f0f2f5; color: #333; }
+        .container { max-width: 1000px; margin: auto; background: white; padding: 40px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        h1 { color: #2c3e50; margin-bottom: 5px; }
+        .subtitle { color: #7f8c8d; margin-bottom: 30px; font-size: 14px; }
+        .veredicto { font-size: 28px; font-weight: bold; text-align: center; padding: 25px; border-radius: 10px; margin: 30px 0; letter-spacing: 1px; background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+        h2 { color: #34495e; border-bottom: 2px solid #ecf0f1; padding-bottom: 10px; margin-top: 30px; }
+        .resumen { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; }
+        .card { background: #f8f9fa; padding: 20px; border-radius: 8px; border-left: 4px solid #3498db; }
+        .card p { margin: 5px 0; font-size: 15px; }
+        .card strong { color: #2c3e50; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        th { background: #34495e; color: white; padding: 15px; text-align: left; font-weight: 600; }
+        td { padding: 12px 15px; border-bottom: 1px solid #eee; }
+        tr:last-child td { border-bottom: none; }
+        .footer { text-align: center; margin-top: 40px; color: #bdc3c7; font-size: 12px; }
+      </style>
+    </head>
+    <body>
+      <div class="container">
+        <h1>📊 Reporte de Prueba: Creación de Pedido</h1>
+        <p class="subtitle">Generado el 12/08/2026, 14:06:08</p>
+        
+        <div class="veredicto">
+          ❌ PRUEBA FALLIDA
+        </div>
+
+        <h2>🎯 Objetivo de la Prueba</h2>
+        <p>Validar el rendimiento y correcto funcionamiento del flujo crítico de creación de pedidos (checkout) para el rol CLIENTE, simulando 10 usuarios concurrentes.</p>
+        <p><strong>Casos cubiertos:</strong> CP-141 a CP-147 (Creación con productos y fórmula, datos inmutables, cálculo de envío/total, fecha estimada, validación de campos, estado inicial y notificación).</p>
+
+        <h2>⚙️ Resumen de Ejecución</h2>
+        <div class="resumen">
+          <div class="card">
+            <p><strong>Duración total:</strong> 121.67 segundos</p>
+            <p><strong>Peticiones HTTP:</strong> 906</p>
+          </div>
+          <div class="card">
+            <p><strong>Tasa de fallo HTTP:</strong> 83.33%</p>
+            <p><strong>p(95) de respuesta:</strong> 128.80 ms</p>
+          </div>
+        </div>
+
+        <h2>📋 Resultados Detallados por Caso de Prueba</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Caso de Prueba</th>
+              <th style="text-align: center;">Aciertos</th>
+              <th style="text-align: center;">Fallos</th>
+              <th style="text-align: center;">Estado</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+      <tr>
+        <td style="padding: 12px; border-bottom: 1px solid #eee;">Login exitoso (200)</td>
+        <td style="padding: 12px; border-bottom: 1px solid #eee; text-align: center;">151</td>
+        <td style="padding: 12px; border-bottom: 1px solid #eee; text-align: center;">0</td>
+        <td style="padding: 12px; border-bottom: 1px solid #eee; text-align: center;"><span style="color: #155724; background-color: #d4edda; padding: 4px 8px; border-radius: 4px; font-weight: bold;">✅ APROBADO</span></td>
+      </tr>
+    
+      <tr>
+        <td style="padding: 12px; border-bottom: 1px solid #eee;">CP-141: Pedido creado (200/201)</td>
+        <td style="padding: 12px; border-bottom: 1px solid #eee; text-align: center;">0</td>
+        <td style="padding: 12px; border-bottom: 1px solid #eee; text-align: center;">151</td>
+        <td style="padding: 12px; border-bottom: 1px solid #eee; text-align: center;"><span style="color: #721c24; background-color: #f8d7da; padding: 4px 8px; border-radius: 4px; font-weight: bold;">❌ FALLÓ</span></td>
+      </tr>
+    
+      <tr>
+        <td style="padding: 12px; border-bottom: 1px solid #eee;">CP-147: Confirmación de creación</td>
+        <td style="padding: 12px; border-bottom: 1px solid #eee; text-align: center;">151</td>
+        <td style="padding: 12px; border-bottom: 1px solid #eee; text-align: center;">0</td>
+        <td style="padding: 12px; border-bottom: 1px solid #eee; text-align: center;"><span style="color: #155724; background-color: #d4edda; padding: 4px 8px; border-radius: 4px; font-weight: bold;">✅ APROBADO</span></td>
+      </tr>
+    
+      <tr>
+        <td style="padding: 12px; border-bottom: 1px solid #eee;">CP-145: Rechaza pedido sin dirección/ciudad (400)</td>
+        <td style="padding: 12px; border-bottom: 1px solid #eee; text-align: center;">151</td>
+        <td style="padding: 12px; border-bottom: 1px solid #eee; text-align: center;">0</td>
+        <td style="padding: 12px; border-bottom: 1px solid #eee; text-align: center;"><span style="color: #155724; background-color: #d4edda; padding: 4px 8px; border-radius: 4px; font-weight: bold;">✅ APROBADO</span></td>
+      </tr>
+    
+          </tbody>
+        </table>
+
+        <div class="footer">
+          Reporte generado automáticamente por k6 para el proyecto Óptica Balamb.
+        </div>
+      </div>
+    </body>
+    </html>
+  

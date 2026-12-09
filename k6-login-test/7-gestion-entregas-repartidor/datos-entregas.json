@@ -1,0 +1,13 @@
+{
+  "credenciales_repartidor": {
+    "email": "ana@email.com",
+    "contrasena": "Ana789*"
+  },
+  "credenciales_admin": {
+    "email": "admin@opticam.com",
+    "contrasena": "Admin123!"
+  },
+  "distribucion_prueba": {
+    "id_distribucion": 1
+  }
+}

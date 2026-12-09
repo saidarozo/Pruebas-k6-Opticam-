@@ -1,0 +1,16 @@
+{
+  "credenciales_cliente": {
+    "email": "carlos@email.com",
+    "contrasena": "Carlos456*"
+  },
+  "pedido": {
+    "direccion_entrega": "Carrera 45 #23-12",
+    "ciudad_bogota": "Bogotá",
+    "ciudad_otra": "Medellín",
+    "id_formula": 2,
+    "productos": [
+      { "id_producto": 2, "cantidad": 1 },
+      { "id_producto": 12, "cantidad": 1 }
+    ]
+  }
+}
