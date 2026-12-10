@@ -22,10 +22,10 @@
     <body>
       <div class="container">
         <h1>📊 Reporte de Prueba de Rendimiento k6</h1>
-        <p><strong>Fecha de ejecución:</strong> 12/09/2026, 15:49:27</p>
+        <p><strong>Fecha de ejecución:</strong> 12/08/2026, 18:25:15</p>
 
-        <div class="veredicto fallido">
-          PRUEBA FALLIDA
+        <div class="veredicto aprobado">
+          PRUEBA APROBADA
         </div>
 
         <h2>🎯 Objetivo de la Prueba</h2>
@@ -33,12 +33,12 @@
 
         <h2>⚙️ Resumen de Ejecución</h2>
         <div class="resumen">
-          <p><strong>Duración total:</strong> 214.82 segundos</p>
-          <p><strong>VUs máximas alcanzadas:</strong> 150</p>
-          <p><strong>Peticiones HTTP realizadas:</strong> 5939</p>
-          <p><strong>Tasa de fallo HTTP:</strong> 1.16%</p>
-          <p><strong>Tiempo de respuesta promedio:</strong> 6.44 ms</p>
-          <p><strong>Tiempo de respuesta p(95):</strong> 13.51 ms</p>
+          <p><strong>Duración total:</strong> 213.96 segundos</p>
+          <p><strong>VUs máximas alcanzadas:</strong> 30</p>
+          <p><strong>Peticiones HTTP realizadas:</strong> 1847</p>
+          <p><strong>Tasa de fallo HTTP:</strong> 0.00%</p>
+          <p><strong>Tiempo de respuesta promedio:</strong> 7.56 ms</p>
+          <p><strong>Tiempo de respuesta p(95):</strong> 8.28 ms</p>
         </div>
 
         <h2>📋 Resultados Detallados por Caso de Prueba</h2>
@@ -54,21 +54,21 @@
           <tbody>
       <tr>
         <td style="padding: 8px; border: 1px solid #ddd;">CP-016: Dashboard accesible (200)</td>
-        <td style="padding: 8px; border: 1px solid #ddd; text-align: center;">5840</td>
-        <td style="padding: 8px; border: 1px solid #ddd; text-align: center;">69</td>
-        <td style="padding: 8px; border: 1px solid #ddd; text-align: center;"><span style="color: red; font-weight: bold;">❌ FALLÓ</span></td>
+        <td style="padding: 8px; border: 1px solid #ddd; text-align: center;">1817</td>
+        <td style="padding: 8px; border: 1px solid #ddd; text-align: center;">0</td>
+        <td style="padding: 8px; border: 1px solid #ddd; text-align: center;"><span style="color: green; font-weight: bold;">✅ APROBADO</span></td>
       </tr>
     
       <tr>
         <td style="padding: 8px; border: 1px solid #ddd;">CP-017: Respuesta no vacía</td>
-        <td style="padding: 8px; border: 1px solid #ddd; text-align: center;">5840</td>
-        <td style="padding: 8px; border: 1px solid #ddd; text-align: center;">69</td>
-        <td style="padding: 8px; border: 1px solid #ddd; text-align: center;"><span style="color: red; font-weight: bold;">❌ FALLÓ</span></td>
+        <td style="padding: 8px; border: 1px solid #ddd; text-align: center;">1817</td>
+        <td style="padding: 8px; border: 1px solid #ddd; text-align: center;">0</td>
+        <td style="padding: 8px; border: 1px solid #ddd; text-align: center;"><span style="color: green; font-weight: bold;">✅ APROBADO</span></td>
       </tr>
     
       <tr>
         <td style="padding: 8px; border: 1px solid #ddd;">CP-018: Sin errores de autorización (401/403)</td>
-        <td style="padding: 8px; border: 1px solid #ddd; text-align: center;">5909</td>
+        <td style="padding: 8px; border: 1px solid #ddd; text-align: center;">1817</td>
         <td style="padding: 8px; border: 1px solid #ddd; text-align: center;">0</td>
         <td style="padding: 8px; border: 1px solid #ddd; text-align: center;"><span style="color: green; font-weight: bold;">✅ APROBADO</span></td>
       </tr>
@@ -86,19 +86,7 @@
           </thead>
           <tbody>
           <tr>
-            <td style="padding: 8px; border: 1px solid #ddd;">http_req_duration</td>
-            <td style="padding: 8px; border: 1px solid #ddd;">p(95)<800</td>
-            <td style="padding: 8px; border: 1px solid #ddd; text-align: center;"><span style="color: green;">✅ CUMPLIDO</span></td>
-          </tr>
-        
-          <tr>
-            <td style="padding: 8px; border: 1px solid #ddd;">login_duration</td>
-            <td style="padding: 8px; border: 1px solid #ddd;">p(95)<1000</td>
-            <td style="padding: 8px; border: 1px solid #ddd; text-align: center;"><span style="color: green;">✅ CUMPLIDO</span></td>
-          </tr>
-        
-          <tr>
-            <td style="padding: 8px; border: 1px solid #ddd;">login_fail_rate</td>
+            <td style="padding: 8px; border: 1px solid #ddd;">http_req_failed</td>
             <td style="padding: 8px; border: 1px solid #ddd;">rate<1</td>
             <td style="padding: 8px; border: 1px solid #ddd; text-align: center;"><span style="color: green;">✅ CUMPLIDO</span></td>
           </tr>
@@ -110,15 +98,27 @@
           </tr>
         
           <tr>
-            <td style="padding: 8px; border: 1px solid #ddd;">http_req_failed</td>
+            <td style="padding: 8px; border: 1px solid #ddd;">login_fail_rate</td>
             <td style="padding: 8px; border: 1px solid #ddd;">rate<1</td>
+            <td style="padding: 8px; border: 1px solid #ddd; text-align: center;"><span style="color: green;">✅ CUMPLIDO</span></td>
+          </tr>
+        
+          <tr>
+            <td style="padding: 8px; border: 1px solid #ddd;">http_req_duration</td>
+            <td style="padding: 8px; border: 1px solid #ddd;">p(95)<800</td>
+            <td style="padding: 8px; border: 1px solid #ddd; text-align: center;"><span style="color: green;">✅ CUMPLIDO</span></td>
+          </tr>
+        
+          <tr>
+            <td style="padding: 8px; border: 1px solid #ddd;">login_duration</td>
+            <td style="padding: 8px; border: 1px solid #ddd;">p(95)<1000</td>
             <td style="padding: 8px; border: 1px solid #ddd; text-align: center;"><span style="color: green;">✅ CUMPLIDO</span></td>
           </tr>
         </tbody>
         </table>
 
         <div class="footer">
-          Generado automáticamente por k6 - 2026-12-09T20:49:27.436Z
+          Generado automáticamente por k6 - 2026-12-08T23:25:15.135Z
         </div>
       </div>
     </body>

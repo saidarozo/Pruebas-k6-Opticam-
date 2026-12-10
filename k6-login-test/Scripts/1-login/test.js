@@ -15,8 +15,8 @@ export const options = {
   // 1. CARGA ESCALONADA (ramping)
   stages: [
     { duration: "30s", target: 10 }, // Calentamiento: subir a 10 VUs
-    { duration: "1m", target: 30 }, // Estable: mantener 10 VUs
-    { duration: "30s", target: 50 }, // Pico: subir a 30 VUs
+    { duration: "1m", target: 10 }, // Estable: mantener 10 VUs
+    { duration: "30s", target: 30 }, // Pico: subir a 30 VUs
     { duration: "1m", target: 30 }, // Estable en pico
     { duration: "30s", target: 0 }, // Enfriamiento: bajar a 0
   ],
